@@ -1,0 +1,22 @@
+{
+ "cadets": [
+  {"id":"s1","name":"Karimov Aziz","group":"241-a","kurs":3,"sample":true,"createdAt":1796842000000},
+  {"id":"s2","name":"Tursunov Jasur","group":"241-a","kurs":3,"sample":true,"createdAt":1796842000001},
+  {"id":"s3","name":"Rahimov Sardor","group":"241-b","kurs":3,"sample":true,"createdAt":1796842000002},
+  {"id":"s4","name":"Olimov Bekzod","group":"241-b","kurs":3,"sample":true,"createdAt":1796842000003},
+  {"id":"s5","name":"Nazarov Otabek","group":"231-a","kurs":4,"sample":true,"createdAt":1796842000004}
+ ],
+ "awards": [
+  {"id":"a1","cadetId":"s1","cat":"dars","points":5,"reason":"Taktika darsida a'lo javob","date":"2026-12-02","sample":true,"createdAt":1796842000010},
+  {"id":"a2","cadetId":"s1","cat":"musobaqa","points":15,"reason":"Kross bo'yicha 1-o'rin","date":"2026-12-05","sample":true,"createdAt":1796842000011},
+  {"id":"a3","cadetId":"s2","cat":"tadbir","points":8,"reason":"Bayram tadbirini tashkil etishda faollik","date":"2026-12-03","sample":true,"createdAt":1796842000012},
+  {"id":"a4","cadetId":"s2","cat":"dars","points":5,"reason":"Topografiya amaliyotida namuna ko'rsatdi","date":"2026-12-07","sample":true,"createdAt":1796842000013},
+  {"id":"a5","cadetId":"s3","cat":"musobaqa","points":10,"reason":"Otish musobaqasida 2-o'rin","date":"2026-12-05","sample":true,"createdAt":1796842000014},
+  {"id":"a6","cadetId":"s3","cat":"dars","points":4,"reason":"Nazorat ishida yuqori baho","date":"2026-12-08","sample":true,"createdAt":1796842000015},
+  {"id":"a7","cadetId":"s4","cat":"tadbir","points":6,"reason":"Saf ko'rigida a'lo tayyorgarlik","date":"2026-12-06","sample":true,"createdAt":1796842000016},
+  {"id":"a8","cadetId":"s5","cat":"xizmat","points":3,"reason":"Navbatchilikda intizom","date":"2026-12-08","sample":true,"createdAt":1796842000017},
+  {"id":"a9","cadetId":"s4","cat":"intizom","points":-5,"reason":"Saf mashg'ulotiga kechikish","date":"2026-12-08","sample":true,"createdAt":1796842000018},
+  {"id":"a10","cadetId":"s3","cat":"sport","points":12,"reason":"Jismoniy tayyorgarlik normativi a'lo","date":"2026-12-04","sample":true,"createdAt":1796842000019},
+  {"id":"a11","cadetId":"s1","cat":"olimpiada","points":20,"reason":"Kafedra olimpiadasida 1-o'rin","date":"2026-11-28","sample":true,"createdAt":1796842000020}
+ ]
+}
