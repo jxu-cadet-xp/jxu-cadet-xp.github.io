@@ -22,7 +22,12 @@
    "born": 2005,
    "sample": true,
    "createdAt": 1796842000001,
-   "note": ""
+   "note": "",
+   "bat": "2-Batalyon",
+   "cmdPos": "Kurs boshlig'i",
+   "cmdRank": "",
+   "cmdName": "",
+   "cmdDate": ""
   },
   {
    "id": "s3",
