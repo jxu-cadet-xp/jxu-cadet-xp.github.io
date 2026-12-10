@@ -1,4 +1,16 @@
 {
- "cadets": [],
+ "cadets": [
+  {
+   "id": "mxhygml8d2xm2t",
+   "name": "Zaribboyev Xalil",
+   "rank": "Kursant",
+   "position": "Oddiy askar",
+   "group": "241 A",
+   "kurs": 3,
+   "born": "",
+   "note": "",
+   "createdAt": 1796931234908
+  }
+ ],
  "awards": []
 }
