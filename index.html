@@ -547,7 +547,7 @@ function openSetup(first){
   <form id="suF">${token?"":`<label for="suT">GitHub kaliti (github_pat_...)</label>${pw("suT","github_pat_...")}`}<label for="suL">Yangi login</label><input id="suL" autocomplete="username" required minlength="3" value="admin"><label for="suP">Yangi parol (kamida 10 ta belgi)</label>${pw("suP")}<label for="suP2">Parolni takrorlang</label>${pw("suP2")}<div style="height:12px"></div><button class="pri" type="submit" style="width:100%">Saqlash</button><div style="height:8px"></div><button type="button" id="dX" style="width:100%">Bekor qilish</button><div class="msg" id="suM" role="status"></div></form>`);
 }
 function stampG(ok){const g=$("gate");if(!g)return;g.querySelector(".stamp")?.remove();const d=document.createElement("div");d.className="stamp"+(ok?"":" no");d.innerHTML=ok?"<b>RUXSAT BERILDI</b>":"<b>RAD ETILDI</b>";g.appendChild(d);if(!ok)setTimeout(()=>d.remove(),1300)}
-function enter(t){token=t;try{localStorage.setItem(TK,t)}catch(err){}stampG(true);setTimeout(()=>{closeOv();setWrite(true);load();toast("Admin rejimi yoqildi");scrollTo({top:0,behavior:"smooth"})},1100)}
+function enter(t){token=t;preview=false;try{localStorage.setItem(TK,t)}catch(err){}stampG(true);setTimeout(()=>{closeOv();setWrite(true);load();toast("Admin rejimi yoqildi");scrollTo({top:0,behavior:"smooth"})},1100)}
 async function login(){
   const L=$("lgL").value,P=$("lgP").value,m=$("lgM");m.className="msg";m.textContent="Tekshirilmoqda…";
   const a=await getAdm();if(!a){m.className="msg err";m.textContent="Admin hali sozlanmagan.";return}
@@ -583,7 +583,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("ov").classList.c
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1}):null;
 if(!io)document.querySelectorAll(".rv").forEach(x=>x.classList.add("in"));
 $("rD").value=today();recFields();$("cPv").innerHTML=avatar("");
-setWrite(!!token);
+preview=true;setWrite(!!token);
 load().then(()=>{const h=location.hash;if(h.startsWith("#k-"))openCadet(h.slice(3),true)});
 setInterval(()=>{if(!document.hidden&&!busyEdit())load()},60000);
 function busyEdit(){const a=document.activeElement;return a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)}
