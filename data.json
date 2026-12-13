@@ -2,75 +2,93 @@
  "cadets": [
   {
    "id": "s1",
-   "name": "Karimov Aziz Bahodirovich",
+   "name": "Zaribboyev Halil Zohid o'g'li",
    "rank": "Kichik serjant",
-   "group": "241-a",
+   "group": "241-A",
    "kurs": 3,
    "position": "Bo'linma komandiri",
    "born": 2004,
-   "sample": true,
    "createdAt": 1796842000000,
-   "note": "Intizomli, tashabbuskor. Jamoada obro'ga ega, topshiriqlarni o'z vaqtida bajaradi."
+   "note": "Intizomli, tashabbuskor. Jamoada obro'ga ega, topshiriqlarni o'z vaqtida bajaradi.",
+   "photo": ""
   },
   {
    "id": "s2",
-   "name": "Tursunov Jasur Akmalovich",
+   "name": "Abdug'aniyev Abdulaziz Doston o'g'li",
    "rank": "Kursant",
-   "group": "241-a",
+   "group": "143",
    "kurs": 3,
    "position": "",
    "born": 2005,
-   "sample": true,
    "createdAt": 1796842000001,
    "note": "",
-   "bat": "2-Batalyon",
-   "cmdPos": "Kurs boshlig'i",
-   "cmdRank": "",
-   "cmdName": "",
-   "cmdDate": ""
+   "photo": ""
   },
   {
    "id": "s3",
-   "name": "Rahimov Sardor Ilhomovich",
+   "name": "Ashurov Raxmatulla Anvar o'g'li",
    "rank": "Kursant",
-   "group": "241-b",
+   "group": "241-B",
    "kurs": 3,
    "position": "",
    "born": 2004,
-   "sample": true,
    "createdAt": 1796842000002,
-   "note": ""
+   "note": "",
+   "photo": ""
   },
   {
    "id": "s4",
-   "name": "Olimov Bekzod Rustamovich",
+   "name": "Boltaboyev Diyorbek Zafar o'g'li",
    "rank": "Kursant",
-   "group": "241-b",
+   "group": "243",
    "kurs": 3,
    "position": "",
    "born": 2005,
-   "sample": true,
    "createdAt": 1796842000003,
-   "note": ""
+   "note": "",
+   "photo": ""
   },
   {
    "id": "s5",
-   "name": "Nazarov Otabek Shuhratovich",
+   "name": "Panjiyev Jasurbek Ilxom o'g'li",
    "rank": "Serjant",
-   "group": "231-a",
+   "group": "241-A",
    "kurs": 4,
    "position": "Vzvod komandiri o'rinbosari",
    "born": 2003,
-   "sample": true,
    "createdAt": 1796842000004,
-   "note": ""
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "s6",
+   "name": "Raxmatov Doston Bobur o'g'li",
+   "rank": "Kursant",
+   "group": "142",
+   "kurs": 3,
+   "position": "",
+   "born": 2005,
+   "createdAt": 1796842000001,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "s7",
+   "name": "Nematov Bexruz",
+   "rank": "Kursant",
+   "group": "243",
+   "kurs": 3,
+   "position": "",
+   "born": 2005,
+   "createdAt": 1796842000003,
+   "note": "",
+   "photo": ""
   }
  ],
  "awards": [
   {
    "id": "r0",
    "cadetId": "s1",
-   "sample": true,
    "createdAt": 1796842000100,
    "note": "",
    "type": "baho",
@@ -82,7 +100,6 @@
   {
    "id": "r1",
    "cadetId": "s1",
-   "sample": true,
    "createdAt": 1796842000101,
    "note": "",
    "type": "baho",
@@ -94,7 +111,6 @@
   {
    "id": "r2",
    "cadetId": "s1",
-   "sample": true,
    "createdAt": 1796842000102,
    "note": "",
    "type": "baho",
@@ -106,7 +122,6 @@
   {
    "id": "r3",
    "cadetId": "s1",
-   "sample": true,
    "createdAt": 1796842000103,
    "note": "",
    "type": "baho",
@@ -118,7 +133,6 @@
   {
    "id": "r4",
    "cadetId": "s2",
-   "sample": true,
    "createdAt": 1796842000104,
    "note": "",
    "type": "baho",
@@ -130,7 +144,6 @@
   {
    "id": "r5",
    "cadetId": "s2",
-   "sample": true,
    "createdAt": 1796842000105,
    "note": "",
    "type": "baho",
@@ -142,7 +155,6 @@
   {
    "id": "r6",
    "cadetId": "s2",
-   "sample": true,
    "createdAt": 1796842000106,
    "note": "",
    "type": "baho",
@@ -154,7 +166,6 @@
   {
    "id": "r7",
    "cadetId": "s2",
-   "sample": true,
    "createdAt": 1796842000107,
    "note": "",
    "type": "baho",
@@ -166,7 +177,6 @@
   {
    "id": "r8",
    "cadetId": "s3",
-   "sample": true,
    "createdAt": 1796842000108,
    "note": "",
    "type": "baho",
@@ -178,7 +188,6 @@
   {
    "id": "r9",
    "cadetId": "s3",
-   "sample": true,
    "createdAt": 1796842000109,
    "note": "",
    "type": "baho",
@@ -190,7 +199,6 @@
   {
    "id": "r10",
    "cadetId": "s3",
-   "sample": true,
    "createdAt": 1796842000110,
    "note": "",
    "type": "baho",
@@ -202,7 +210,6 @@
   {
    "id": "r11",
    "cadetId": "s3",
-   "sample": true,
    "createdAt": 1796842000111,
    "note": "",
    "type": "baho",
@@ -214,7 +221,6 @@
   {
    "id": "r12",
    "cadetId": "s4",
-   "sample": true,
    "createdAt": 1796842000112,
    "note": "",
    "type": "baho",
@@ -226,7 +232,6 @@
   {
    "id": "r13",
    "cadetId": "s4",
-   "sample": true,
    "createdAt": 1796842000113,
    "note": "",
    "type": "baho",
@@ -238,7 +243,6 @@
   {
    "id": "r14",
    "cadetId": "s4",
-   "sample": true,
    "createdAt": 1796842000114,
    "note": "",
    "type": "baho",
@@ -250,7 +254,6 @@
   {
    "id": "r15",
    "cadetId": "s4",
-   "sample": true,
    "createdAt": 1796842000115,
    "note": "",
    "type": "baho",
@@ -262,7 +265,6 @@
   {
    "id": "r16",
    "cadetId": "s5",
-   "sample": true,
    "createdAt": 1796842000116,
    "note": "",
    "type": "baho",
@@ -274,7 +276,6 @@
   {
    "id": "r17",
    "cadetId": "s5",
-   "sample": true,
    "createdAt": 1796842000117,
    "note": "",
    "type": "baho",
@@ -286,7 +287,6 @@
   {
    "id": "r18",
    "cadetId": "s5",
-   "sample": true,
    "createdAt": 1796842000118,
    "note": "",
    "type": "baho",
@@ -298,7 +298,6 @@
   {
    "id": "r19",
    "cadetId": "s5",
-   "sample": true,
    "createdAt": 1796842000119,
    "note": "",
    "type": "baho",
@@ -310,7 +309,6 @@
   {
    "id": "r20",
    "cadetId": "s1",
-   "sample": true,
    "createdAt": 1796842000120,
    "note": "",
    "type": "tadbir",
@@ -321,7 +319,6 @@
   {
    "id": "r21",
    "cadetId": "s1",
-   "sample": true,
    "createdAt": 1796842000121,
    "note": "",
    "type": "tadbir",
@@ -332,7 +329,6 @@
   {
    "id": "r22",
    "cadetId": "s2",
-   "sample": true,
    "createdAt": 1796842000122,
    "note": "",
    "type": "tadbir",
@@ -343,7 +339,6 @@
   {
    "id": "r23",
    "cadetId": "s3",
-   "sample": true,
    "createdAt": 1796842000123,
    "note": "",
    "type": "tadbir",
@@ -354,7 +349,6 @@
   {
    "id": "r24",
    "cadetId": "s5",
-   "sample": true,
    "createdAt": 1796842000124,
    "note": "",
    "type": "tadbir",
@@ -365,7 +359,6 @@
   {
    "id": "r25",
    "cadetId": "s1",
-   "sample": true,
    "createdAt": 1796842000125,
    "note": "",
    "type": "ragbat",
@@ -376,7 +369,6 @@
   {
    "id": "r26",
    "cadetId": "s2",
-   "sample": true,
    "createdAt": 1796842000126,
    "note": "",
    "type": "ragbat",
@@ -387,7 +379,6 @@
   {
    "id": "r27",
    "cadetId": "s5",
-   "sample": true,
    "createdAt": 1796842000127,
    "note": "",
    "type": "ragbat",
@@ -398,7 +389,6 @@
   {
    "id": "r28",
    "cadetId": "s4",
-   "sample": true,
    "createdAt": 1796842000128,
    "note": "",
    "type": "tanbeh",
@@ -410,7 +400,6 @@
   {
    "id": "r29",
    "cadetId": "s3",
-   "sample": true,
    "createdAt": 1796842000129,
    "note": "",
    "type": "tanbeh",
@@ -418,6 +407,125 @@
    "title": "Kiyim-bosh tartibini buzgani uchun",
    "status": "off",
    "date": "2026-10-02"
+  },
+  {
+   "id": "r4x6",
+   "cadetId": "s6",
+   "createdAt": 1796842000104,
+   "note": "",
+   "type": "baho",
+   "subject": "Umumiy taktika",
+   "grade": 4,
+   "title": "Oraliq nazorat",
+   "date": "2026-11-14"
+  },
+  {
+   "id": "r5x6",
+   "cadetId": "s6",
+   "createdAt": 1796842000105,
+   "note": "",
+   "type": "baho",
+   "subject": "Operativ san'at",
+   "grade": 4,
+   "title": "Oraliq nazorat",
+   "date": "2026-11-15"
+  },
+  {
+   "id": "r6x6",
+   "cadetId": "s6",
+   "createdAt": 1796842000106,
+   "note": "",
+   "type": "baho",
+   "subject": "Topografiya",
+   "grade": 5,
+   "title": "Oraliq nazorat",
+   "date": "2026-11-16"
+  },
+  {
+   "id": "r7x6",
+   "cadetId": "s6",
+   "createdAt": 1796842000107,
+   "note": "",
+   "type": "baho",
+   "subject": "Jismoniy tayyorgarlik",
+   "grade": 4,
+   "title": "Oraliq nazorat",
+   "date": "2026-11-17"
+  },
+  {
+   "id": "r22x6",
+   "cadetId": "s6",
+   "createdAt": 1796842000122,
+   "note": "",
+   "type": "tadbir",
+   "title": "Mustaqillik bayrami tadbiri",
+   "result": "Tashkilotchi",
+   "date": "2026-09-01"
+  },
+  {
+   "id": "r26x6",
+   "cadetId": "s6",
+   "createdAt": 1796842000126,
+   "note": "",
+   "type": "ragbat",
+   "kind": "Minnatdorchilik",
+   "title": "Bayram tadbirini yuqori saviyada tashkil etgani uchun",
+   "date": "2026-09-05"
+  },
+  {
+   "id": "r12x7",
+   "cadetId": "s7",
+   "createdAt": 1796842000112,
+   "note": "",
+   "type": "baho",
+   "subject": "Umumiy taktika",
+   "grade": 3,
+   "title": "Oraliq nazorat",
+   "date": "2026-11-22"
+  },
+  {
+   "id": "r13x7",
+   "cadetId": "s7",
+   "createdAt": 1796842000113,
+   "note": "",
+   "type": "baho",
+   "subject": "Operativ san'at",
+   "grade": 4,
+   "title": "Oraliq nazorat",
+   "date": "2026-11-23"
+  },
+  {
+   "id": "r14x7",
+   "cadetId": "s7",
+   "createdAt": 1796842000114,
+   "note": "",
+   "type": "baho",
+   "subject": "Topografiya",
+   "grade": 3,
+   "title": "Oraliq nazorat",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "r15x7",
+   "cadetId": "s7",
+   "createdAt": 1796842000115,
+   "note": "",
+   "type": "baho",
+   "subject": "Jismoniy tayyorgarlik",
+   "grade": 4,
+   "title": "Oraliq nazorat",
+   "date": "2026-11-10"
+  },
+  {
+   "id": "r28x7",
+   "cadetId": "s7",
+   "createdAt": 1796842000128,
+   "note": "",
+   "type": "tanbeh",
+   "kind": "Hayfsan",
+   "title": "Saf mashg'ulotiga kechikkani uchun",
+   "status": "on",
+   "date": "2026-12-08"
   }
  ]
 }
