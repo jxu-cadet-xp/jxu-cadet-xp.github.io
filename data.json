@@ -74,7 +74,7 @@
   },
   {
    "id": "s7",
-   "name": "Nematov Bexruz",
+   "name": "Nematov Bexruz Sharof o'g'li",
    "rank": "Kursant",
    "group": "243",
    "kurs": 3,
@@ -82,7 +82,12 @@
    "born": 2005,
    "createdAt": 1796842000003,
    "note": "",
-   "photo": ""
+   "photo": "",
+   "bat": "",
+   "cmdPos": "Kurs boshlig'i",
+   "cmdRank": "",
+   "cmdName": "",
+   "cmdDate": ""
   }
  ],
  "awards": [
